@@ -20,4 +20,19 @@
   - First push to GitHub.
   - Cross‑project validation scripts (run once per project).
 - **Git repo initialized**: `C:/Projetos/vicentinos-ai-config/.git` (branch `main`).
-- **Next step**: Initial commit ✓, GitHub remote confirmation needed, then expand skills with entity-level details.
+- **Phase 5 (Hooks & CI)**: started.
+- **Completed**:
+  - Hook structure completed.
+  - GitHub Actions CI workflow `.github/workflows/ci.yml` (structure + manifest validation).
+  - Architecture‑level skills populated.
+- **Phase 6 (Adapter READMEs)**: started.
+- **Completed**:
+  - Claude adapter README ✅ (official doc verified).
+  - Gemini adapter README (pending doc validation).
+  - Copilot adapter README (pending doc validation).
+- **Phase 7 (GitHub Remote)**: started.
+- **Completed**:
+  - Repositories pushed to GitHub under `sinedenao`:
+    - `vicentinos-ai-config` (`main` branch) — push confirmed via API (`main -> main`).
+    - `ai-toolkit` — visible at <https://github.com/sinedenao/ai-toolkit>.
+- **Next**: Expand tech‑skill sub‑trees with Vicentinos entity details; validate Gemini/Copilot docs.
