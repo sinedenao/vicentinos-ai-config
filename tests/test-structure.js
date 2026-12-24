@@ -1,7 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const base = 'c:\\Projetos\\vicentinos-ai-config';
+// Resolve repo root relative to this file (portable: works locally and in CI)
+const base = path.resolve(__dirname, '..');
 const checks = [
   'README.md',
   'CONTRIBUTING.md',
