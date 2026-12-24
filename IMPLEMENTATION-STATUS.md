@@ -1,0 +1,21 @@
+# Implementation Status — Vicentinos AI Config (MVP)
+
+- **Phase 4 (Vicentinos AI Config MVP)**: started.
+- **Completed**:
+  - Root README, CONTRIBUTING, SECURITY, LICENSE.
+  - manifest/manifest.json.
+  - Primary skills: `project-architecture/SKILL.md` and `business-rules/SKILL.md`.
+  - Agent skeletons: 4 agent AGENT.md files.
+  - Workflow outlines: 4 WORKFLOW.md files.
+  - Hook structure: common/README.md, adapters/README.md.
+  - MCP guide README.
+  - Installer reference (shared with ai-toolkit).
+  - Test stub test-structure.js.
+  - Architecture decisions extracted from Vicentinos audit (CLAUDE.md, schema, README).
+- **Pending**:
+  - Full tech‑skill sub‑trees (specific to Vicentinos entities).
+  - Detailed adapter READMEs for each platform.
+  - First push to GitHub.
+  - Cross‑project validation scripts (run once per project).
+- **Git repo initialized**: `C:/Projetos/vicentinos-ai-config/.git` (branch `main`).
+- **Next step**: Initial commit, GitHub remote, then expand skills with entity-level details.
