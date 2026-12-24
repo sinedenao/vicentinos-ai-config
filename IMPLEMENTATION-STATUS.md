@@ -6,16 +6,18 @@
   - manifest/manifest.json.
   - Primary skills: `project-architecture/SKILL.md` and `business-rules/SKILL.md`.
   - Agent skeletons: 4 agent AGENT.md files.
-  - Workflow outlines: 4 WORKFLOW.md files.
+  - Workflow outlines: feature-development, bug-fixing, code-review, refactoring.
   - Hook structure: common/README.md, adapters/README.md.
   - MCP guide README.
   - Installer reference (shared with ai-toolkit).
   - Test stub test-structure.js.
   - Architecture decisions extracted from Vicentinos audit (CLAUDE.md, schema, README).
+  - Scripts: lint.sh.
+  - Git repo initialized & committed (`cf51733`).
 - **Pending**:
   - Full tech‑skill sub‑trees (specific to Vicentinos entities).
-  - Detailed adapter READMEs for each platform.
+  - Detailed adapter READMEs for each platform (Gemini/Copilot need official doc validation).
   - First push to GitHub.
   - Cross‑project validation scripts (run once per project).
 - **Git repo initialized**: `C:/Projetos/vicentinos-ai-config/.git` (branch `main`).
-- **Next step**: Initial commit, GitHub remote, then expand skills with entity-level details.
+- **Next step**: Initial commit ✓, GitHub remote confirmation needed, then expand skills with entity-level details.
