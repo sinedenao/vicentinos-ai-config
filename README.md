@@ -52,6 +52,25 @@ vicentinos-ai-config/
 - **Adapters** → `adapters/<platform>/README.md`
 - **MCP** → `mcp/README.md`
 
+## Install as marketplace skill (Claude Code / Codex / Gemini / Copilot)
+
+Because this repo follows the same layout as the **ai-toolkit**, you can install it into any project (including `vicentinos/`) with the toolkit CLI:
+
+```bash
+# From inside the target project folder
+npx ai-toolkit install --platform claude --skill business-rules
+npx ai-toolkit install --platform claude --skill project-architecture
+npx ai-toolkit install --platform claude --skill security-audit
+# repeat for codex, gemini or copilot as needed
+```
+
+Or copy manually:
+
+```bash
+cp -r skills/business-rules <project>/.claude/skills/business-rules
+cp -r skills/project-architecture <project>/.claude/skills/project-architecture
+```
+
 ## License
 
 MIT

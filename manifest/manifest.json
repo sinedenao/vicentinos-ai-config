@@ -1,23 +1,36 @@
 {
   "name": "vicentinos-ai-config",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "AI Config for Controle Vicentinos",
   "platforms": ["claude", "codex", "gemini", "copilot"],
   "skills": [
     { "name": "project-architecture" },
-    { "name": "business-rules" }
+    { "name": "business-rules" },
+    { "name": "security-audit" },
+    { "name": "api-design" },
+    { "name": "error-handling" },
+    { "name": "documentation" },
+    { "name": "testing" },
+    { "name": "git-workflow" },
+    { "name": "performance" }
   ],
   "agents": [
     "software-architect",
     "senior-developer",
     "code-reviewer",
-    "test-engineer"
+    "test-engineer",
+    "security-auditor",
+    "database-designer",
+    "backend-developer",
+    "frontend-developer",
+    "devops-engineer"
   ],
   "workflows": [
     "feature-development",
     "bug-fixing",
     "code-review",
-    "refactoring"
+    "refactoring",
+    "security-review"
   ],
   "adapters": [
     "claude",
