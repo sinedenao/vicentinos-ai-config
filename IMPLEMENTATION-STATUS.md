@@ -17,7 +17,6 @@
 - **Pending**:
   - Full tech‑skill sub‑trees (specific to Vicentinos entities).
   - Detailed adapter READMEs for each platform (Gemini/Copilot need official doc validation).
-  - First push to GitHub.
   - Cross‑project validation scripts (run once per project).
 - **Git repo initialized**: `C:/Projetos/vicentinos-ai-config/.git` (branch `main`).
 - **Phase 5 (Hooks & CI)**: started.
@@ -35,4 +34,5 @@
   - Repositories pushed to GitHub under `sinedenao`:
     - `vicentinos-ai-config` (`main` branch) — push confirmed via API (`main -> main`).
     - `ai-toolkit` — visible at <https://github.com/sinedenao/ai-toolkit>.
+  - `.gitignore` updated to ignore `.vercel/` (Vercel deployments).
 - **Next**: Expand tech‑skill sub‑trees with Vicentinos entity details; validate Gemini/Copilot docs.
